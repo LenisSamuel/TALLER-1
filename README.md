@@ -169,4 +169,4 @@ e-commerce-chat-ai/
 
 ## Autor
 
-[Tu Nombre] - Universidad EAFIT
+Samuel Lenis Mira - Universidad EAFIT
